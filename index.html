@@ -516,9 +516,10 @@ const EVENTS = [
     date: '2026-11-20',
     start: '12:00', end: '13:00',
     title: 'Lunch with Andreas Moberg',
-    desc: '',
+    desc: 'Cancelled — sick from Fri 20 Nov. (The guest lecture moved to Fri 4 Dec.)',
     loc: '',
-    category: 'personal'
+    category: 'personal',
+    status: 'cancelled'
   },
   {
     date: '2027-01-19',
@@ -3945,10 +3946,11 @@ const EVENTS = [
     date: '2026-11-20',
     start: '10:15', end: '12:00',
     title: 'Gästföreläsning EU constitutional law',
-    desc: 'Confirmed. Moved from Thu 19 Nov (10:15-12:00) because of the EU Boot Camp for the law students. Lunch with Andreas Moberg follows at 12:00.',
+    desc: 'CANCELLED (sick) — moved to Fri 4 Dec 13:15–15:00. Was moved from Thu 19 Nov (10:15-12:00) because of the EU Boot Camp for the law students. Lunch with Andreas Moberg was to follow at 12:00.',
     loc: 'C-24',
     category: 'fixed',
-    priority: 'must'
+    priority: 'must',
+    status: 'cancelled'
   },
   {
     date: '2026-11-26',
@@ -4027,10 +4029,19 @@ const EVENTS = [
   {
     date: '2026-12-04',
     start: '13:00', end: '15:00',
-    title: 'Meeting — Fri 4 Dec',
-    desc: 'Date confirmed 30 Nov ("4 dec funkar bra"). They have a seminar 10–12; meeting proposed 13:15–15:00, held 13–15. (Etel proposed "4/12, eftermiddagen" by email on 26 Nov.)',
+    title: 'Gästföreläsning EU constitutional law',
+    desc: 'Guest lecture for the law students (course code HRS…? — TBC), rescheduled from Fri 20 Nov (cancelled, sick). Date confirmed 30 Nov ("4 dec funkar bra"); the students have a seminar 10–12. Lecture 13:15–15:00, held 13–15. Room TBC (was C-24).',
     loc: '',
-    category: 'fixed'
+    category: 'fixed',
+    priority: 'must'
+  },
+  {
+    date: '2026-12-04',
+    start: '15:00', end: '17:00',
+    title: 'Post-lecture prep (wind-down)',
+    desc: 'Wind-down after the guest lecture (13:15–15:00). Standing rule: 2 h after every lecture.',
+    loc: '',
+    category: 'work'
   },
   {
     date: '2026-11-26',
